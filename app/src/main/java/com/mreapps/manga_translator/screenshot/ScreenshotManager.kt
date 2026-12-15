@@ -9,14 +9,9 @@ import android.media.Image
 import android.media.ImageReader
 import android.media.projection.MediaProjection
 import android.os.Looper
-import androidx.compose.ui.graphics.painter.BitmapPainter
-import androidx.core.os.postDelayed
 import android.os.Handler
 import android.util.Log
-import android.widget.ImageView
 import androidx.core.graphics.createBitmap
-import okio.IOException
-
 class ScreenshotManager(
     private val context: Context,
     private val mediaProjection: MediaProjection

@@ -1,13 +1,8 @@
 package com.mreapps.manga_translator.ocr
 
 import android.graphics.Bitmap
-import android.util.Log
 import com.mreapps.manga_translator.network.models.OcrResponse
-import com.mreapps.manga_translator.overlay.OverlayService
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch

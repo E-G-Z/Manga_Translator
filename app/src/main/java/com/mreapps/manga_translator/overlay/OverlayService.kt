@@ -1,7 +1,6 @@
 package com.mreapps.manga_translator.overlay
 
 import android.annotation.SuppressLint
-import android.app.Activity
 import android.app.Activity.RESULT_OK
 import android.app.Notification
 import android.app.NotificationChannel
@@ -16,8 +15,6 @@ import android.os.IBinder
 import android.view.View
 import android.view.WindowManager
 import android.widget.Toast
-import androidx.compose.material3.Button
-import android.widget.Button
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.LayerDrawable
@@ -32,12 +29,10 @@ import android.view.MotionEvent
 import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.TextView
-import androidx.compose.ui.unit.dp
 import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
 import com.mreapps.manga_translator.ProjectionState
 import com.mreapps.manga_translator.R
-import com.mreapps.manga_translator.network.MangaApi
 import com.mreapps.manga_translator.network.RetrofitClient
 import com.mreapps.manga_translator.ocr.OcrController
 import com.mreapps.manga_translator.ocr.OcrRepo
@@ -46,8 +41,6 @@ import com.mreapps.manga_translator.screenshot.ScreenshotManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.flow.collect
-import kotlinx.coroutines.flow.compose
 import kotlinx.coroutines.launch
 
 fun Context.toast(message: String, duration: Int = Toast.LENGTH_SHORT) {
